@@ -39,7 +39,17 @@ A web-based ticket management system designed to simplify IT support processes. 
 
 ## Screenshots
 
-Screenshots of the application will be added here.
+### Login Page
+![Login](login.png)
+
+### User Dashboard – Ticket Creation
+![User Dashboard](user-dashboard.png)
+
+### Administrator Dashboard
+![Admin Dashboard](admin-dashboard.png)
+
+### Ticket Details
+![Ticket Details](ticket-details.png)
 
 ## Future Improvements
 
