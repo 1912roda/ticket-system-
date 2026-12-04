@@ -8,7 +8,7 @@ import "dotenv/config";
 
 
 const app = express();
-const port = 3000;
+const port = process.env.PORT||3000;
 const storage = multer.diskStorage({
 
     destination: (req, file, cb) => {
@@ -31,7 +31,7 @@ const upload = multer({
     storage: storage
 });
 app.use(express.static('public'));
-app.use("/uploads", express.static("uploads"));
+//app.use("/uploads", express.static("uploads"));
 
 app.use(express.urlencoded({ extended: true }))
 app.use(session({
@@ -289,11 +289,11 @@ app.post("/register", async (req, res) => {
     );
 
 });
-app.post("/tickets",nurUser,upload.single("anhang"), (req, res) => {
+app.post("/tickets",nurUser,nulter().none(), (req, res) => {
 
-    console.log(req.body)
+   // console.log(req.body)
   
-    console.log(req.file);
+    //console.log(req.file);
 
 
 
