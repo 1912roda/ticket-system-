@@ -217,7 +217,7 @@ app.get("/login",(req,res)=>{
    
 });
 })
-app.get("/", (req, res) => {
+app.get("/",nurAdmin, (req, res) => {
 
     db.all("SELECT * FROM tickets", (err, tickets) => {
 
